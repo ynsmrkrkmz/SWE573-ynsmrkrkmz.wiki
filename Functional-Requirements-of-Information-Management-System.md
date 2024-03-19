@@ -53,5 +53,5 @@
 1. The system shall archive community contents
 1. The user shall respond to the existing posts
 1. The user shall do basic search
-1. The user shall do advanced search according to the information structure that is specific to a community
-1. While searching, the use shall see the contributors of the content
+1. The user shall do advanced search regarding to community, post, profile and their contents.
+1. While searching, the user shall see the contributors of the content

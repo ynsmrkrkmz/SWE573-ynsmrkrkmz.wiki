@@ -44,3 +44,9 @@ to run:
 
 ## Infrastructure
 ![infra](https://github.com/ynsmrkrkmz/SWE573-ynsmrkrkmz/assets/47673647/7898073c-980c-4fc9-b8d4-be4370682d2b)
+
+## Implementation
+I use two main tools: ReactJS for the front end and Spring Boot for the back end. With Spring Boot, I set up the server, handle requests from the user, and interact with the database. I use ReactJS to create the user interface, manage how the app looks and behaves, and handle user interactions. Both parts need to work together smoothly. When users do something on the website, ReactJS talks to Spring Boot to get or change data. To ease managing API calls in ReactJS, I implement react-query library. I can handle request states easily. When a request is called, isLoading, data, isSuccess, isError and more states can be handled. In backend, I have controller, service, repository and entity layers. By using Java Persistence API (JPA), entities are migrated to database and repository layer can operate CRUD (Create, Read, Update, Delete) methods with JPA's repository interfaces. 
+
+## Management Decision
+My strategy in coding is always doing my best. Java and Spring Boot were a new challenge for me. Working with them takes more time than I think. Sometimes, I think changing my mind but I know that things taking more time in the beginning will help me more in further improvements. To tolerate this time and deliver project in time, I will work on the project im my free times. Thus, I want the project like how it has to be.

@@ -1,10 +1,13 @@
 ### Report URL: 
-> https://docs.google.com/document/d/1Tb9fNvntQbNXA1JAbguwV0JZUQBa_9KnBqOr7hVsn2M/edit?usp=sharing
+> https://drive.google.com/file/d/173HMnuh8wrnf9t72lzNciN5QOH6hswQL/view?usp=sharing
 
 ***
 
 ### Deployment URL: 
 > https://infoshare-web-vh5r3eqwyq-uc.a.run.app
+
+### Demo Video URL: 
+> https://drive.google.com/file/d/1PqciFKbDFyguil2AiVeWHy6OX_PcdfpI/view?usp=sharing
 
 ***
 ### Releases
